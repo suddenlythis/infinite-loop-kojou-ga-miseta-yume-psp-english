@@ -39,6 +39,10 @@ Details are in [What is in English](#what-is-in-english),
 
 ## About the game
 
+<p align="center">
+  <a href="screenshots/cover.png"><img src="screenshots/cover.png" width="260" alt="The cover of Infinite Loop: Kojou ga Miseta Yume (PSP, Japan)"></a>
+</p>
+
 | | |
 |---|---|
 | Released | 24 July 2008, Japan only (budget "The Best" edition 25 June 2009) |

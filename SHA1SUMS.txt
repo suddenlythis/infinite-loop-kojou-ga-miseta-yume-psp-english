@@ -1,0 +1,13 @@
+Infinite Loop: The Dream Shown by the Old Castle (PSP) - English translation v1.0 - SHA-1 checksums
+
+The release download
+81cc5102a9bb051d4db3fbb49f44d1f1c6e2dae1  InfiniteLoop-EN-v1.0.zip
+
+Files inside the zip
+13a2a10be05c69704a278fddf556989b7fac692f  InfiniteLoop-EN-v1.0.xdelta
+
+Your disc image
+765d7204476b95a495f1f0ac8b1a1f23a5269574  Infinite Loop - Kojou ga Miseta Yume (Japan).iso
+
+After patching
+660764c06a11c7947d7ae14c4fbfc82b46f2769c  Infinite Loop (English).iso

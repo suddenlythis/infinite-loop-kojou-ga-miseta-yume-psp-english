@@ -1,4 +1,4 @@
-# Installing Infinite Loop: The Dream Shown by the Old Castle, the English translation (v1.0)
+# Installing Infinite Loop: The Dream Shown by the Old Castle, the English translation (v1.0.1)
 
 The download contains only the changes to the game's disc image, not the game. You need your own
 disc image of Infinite Loop - Kojou ga Miseta Yume (Japan), the Redump version.
@@ -24,7 +24,7 @@ disc image of Infinite Loop - Kojou ga Miseta Yume (Japan), the Redump version.
 
 | File | What it is |
 |---|---|
-| `InfiniteLoop-EN-v1.0.xdelta` | The patch for the disc image |
+| `InfiniteLoop-EN-v1.0.1.xdelta` | The patch for the disc image |
 | `README.txt` | The release notes, with these steps |
 
 ## How to apply
@@ -32,14 +32,14 @@ disc image of Infinite Loop - Kojou ga Miseta Yume (Japan), the Redump version.
 ### With Delta Patcher
 
 1. Original file = your Japanese `.iso`
-2. XDelta patch = `InfiniteLoop-EN-v1.0.xdelta`
+2. XDelta patch = `InfiniteLoop-EN-v1.0.1.xdelta`
 3. Tick Backup original file in the settings, then Apply patch.
 4. Rename the patched file to `Infinite Loop (English).iso`.
 
 ### With the command line
 
 ```
-xdelta3 -d -s "Infinite Loop - Kojou ga Miseta Yume (Japan).iso" InfiniteLoop-EN-v1.0.xdelta "Infinite Loop (English).iso"
+xdelta3 -d -s "Infinite Loop - Kojou ga Miseta Yume (Japan).iso" InfiniteLoop-EN-v1.0.1.xdelta "Infinite Loop (English).iso"
 ```
 
 Open `Infinite Loop (English).iso` in your emulator.
@@ -48,7 +48,7 @@ Open `Infinite Loop (English).iso` in your emulator.
 
 | File | Size | SHA-1 after patching |
 |---|---|---|
-| `Infinite Loop (English).iso` | 937,535,488 bytes | `660764c06a11c7947d7ae14c4fbfc82b46f2769c` |
+| `Infinite Loop (English).iso` | 937,535,488 bytes | `3dc1f86cf2c41c9f1e6f1c88227b308b2602cbe4` |
 
 ## After patching
 

@@ -1,4 +1,4 @@
-# Infinite Loop: Kojou ga Miseta Yume (PSP) English translation v1.0
+# Infinite Loop: Kojou ga Miseta Yume (PSP) English translation v1.0.1
 
 An unofficial fan translation patch for **Infinite Loop: The Dream Shown by the Old Castle** (Infinite Loop: Kojou ga Miseta Yume) (インフィニットループ 古城が見せた夢).
 It contains only the changes to the game's disc image, not the game. You need your own disc image
@@ -12,7 +12,7 @@ Prince William of Rizeburg dies the night before his coronation. As a ghost he p
 around him, listens to them, sends dreams to sleepers, and lives the same days over and over, trying
 to stop the deaths and find out who brought the Reaper back.
 
-**[Download the patch (v1.0)](https://github.com/suddenlythis/infinite-loop-kojou-ga-miseta-yume-psp-english/releases/tag/v1.0)**
+**[Download the patch (v1.0.1)](https://github.com/suddenlythis/infinite-loop-kojou-ga-miseta-yume-psp-english/releases/tag/v1.0.1)**
  · [How to install](INSTALL.md) · [Checksums](SHA1SUMS.txt)
 
 <p align="center">
@@ -21,7 +21,7 @@ to stop the deaths and find out who brought the Reaper back.
 
 ## Progress
 
-Version 1.0: the whole game in English, from the story, the keywords and the database to the menus and the pictures with text.
+Version 1.0.1: the whole game in English, from the story, the keywords and the database to the menus and the pictures with text.
 
 | Area | Status | Details |
 |---|---|---|
@@ -164,6 +164,7 @@ If you find a problem, please open an issue and say on which day and in which sc
 
 | Version | Date | Notes |
 |---|---|---|
+| v1.0.1 | 2026-12-22 | Fixed the Backlog. Its English text was spaced a whole Japanese character apart and ran off the right edge of the screen. |
 | v1.0 | 2026-12-21 | First release. The whole game, story, keywords, database, menus and pictures with text. |
 
 ---
